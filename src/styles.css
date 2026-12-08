@@ -9,3 +9,21 @@
 }
 .hs-toast[hidden] { display: none; }
 .hs-toast.hs-error { border-color: #e5484d; }
+
+/* Settings page */
+.hs-settings { display: flex; flex-direction: column; gap: 12px; font-size: 13px; }
+.hs-card { border: 1px solid var(--border, rgba(127,127,127,.3)); border-radius: 8px; padding: 12px 14px; }
+.hs-title { font-size: 14px; margin-bottom: 4px; }
+.hs-muted { color: color-mix(in oklab, currentColor 60%, transparent); margin: 4px 0; }
+.hs-err { color: #e5484d; margin: 4px 0; white-space: pre-wrap; }
+.hs-url { font-family: var(--font-jetbrains, ui-monospace, monospace); }
+.hs-sub { font-weight: 600; margin: 12px 0 4px; }
+.hs-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 6px; }
+.hs-input { flex: 1 1 200px; min-width: 0; padding: 5px 8px; border-radius: 6px; border: 1px solid var(--border, rgba(127,127,127,.35)); background: transparent; color: inherit; font: inherit; }
+.hs-select { flex: 0 0 auto; }
+.hs-btn { padding: 5px 10px; border-radius: 6px; border: 1px solid var(--border, rgba(127,127,127,.35)); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.hs-btn:hover:not(:disabled) { background: color-mix(in oklab, currentColor 8%, transparent); }
+.hs-btn:disabled { opacity: .5; cursor: default; }
+.hs-primary { background: var(--foreground, #e5e5e5); color: var(--background, #111); border-color: transparent; }
+.hs-primary:hover:not(:disabled) { opacity: .9; background: var(--foreground, #e5e5e5); }
+.hs-quiet { border-color: transparent; }
