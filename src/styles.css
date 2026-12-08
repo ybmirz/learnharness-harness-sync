@@ -1,0 +1,11 @@
+.hs-toast {
+	position: fixed; right: 16px; bottom: 16px; z-index: 60;
+	max-width: min(480px, calc(100vw - 32px));
+	padding: 10px 14px; border-radius: 8px; cursor: pointer;
+	border: 1px solid var(--border, rgba(127, 127, 127, 0.3));
+	background: var(--background, #111); color: var(--foreground, #e5e5e5);
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3); font-size: 13px; line-height: 1.45;
+	white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.hs-toast[hidden] { display: none; }
+.hs-toast.hs-error { border-color: #e5484d; }
