@@ -45,3 +45,7 @@ Credentials live outside the data folder (`~/.config/LearnHarness/auth.json` and
 ## Build
 
 Edit `src/`, run `node build.mjs`, then restart the app.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
